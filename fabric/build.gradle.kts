@@ -1,0 +1,13 @@
+import net.morthen.gradle.multiloader.api.Loader
+
+plugins {
+    id("net.morthen.gradle.multiloader")
+}
+
+multiloader {
+    loader = Loader.FABRIC
+}
+
+sourceSets.named("testmod") {
+    resources.srcDir("src/testmod/generated")
+}
